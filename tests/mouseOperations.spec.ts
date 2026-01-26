@@ -54,3 +54,12 @@ test("Drag and drop handling", async ({page})=>{
     await expect(page.locator("div#droppable p")).toHaveText("Dropped!")
 
 })
+
+// Mouse Operations
+
+// click - click()
+// right click - click({button:'right'})
+// double click - dblclick()
+// scroll down - scrollIntoViewIfNeeded()
+// Mouse Over - hover()
+// Drag and drop - SourceLocator.dragTo(TargetLocator)
